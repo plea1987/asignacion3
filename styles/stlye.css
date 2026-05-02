@@ -1,0 +1,112 @@
+body {
+    background-color: black;
+    font-family: "Raleway", sans-serif; 
+    color: #FFFFFF;
+    
+}
+
+header {    
+    font-size: medium;
+    text-align: center;  
+}
+
+main {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+
+}
+
+main img {
+    padding: 10px;
+    width: 500px;
+    border-radius: 5%;    
+}
+
+.concept {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.concept img {
+    border-radius: 5%;
+    width: 300px;
+    margin: 10px;
+    
+}
+
+.concept ul {
+    text-align: justify;
+    width: 600px;
+    margin-top: 15px;
+    padding-top: 15px;
+    
+}
+
+
+
+ul {
+    list-style-type: none;
+    text-align: center;
+}
+      
+
+.osos img {
+    
+    height: 150px;
+    
+}
+
+h2 {
+    background-color: #1E1A13;
+   padding: 20px;
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+nav {
+   
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15%;  
+
+}
+
+i:hover {
+        color: blue;
+}
+
+
+nav img {   
+    height: 500px;
+    border-radius: 5%;
+}
+
+.caracteristicas {
+    display: flex;
+    height: 180px;
+    padding-top: 30px;
+    justify-content: center; 
+    line-height: 2;  
+    background-color: #1E1A13;
+    gap: 5%;
+}
+ 
+    
+
+
+footer {
+    margin-top: 20px;
+    background-color: #1E1A13;
+    justify-content: center;
+    padding: 10px;
+    display: flex;
+    text-decoration: none;
+    vertical-align: middle;
+}
+
+a {
+    color: #FFFFFF;
+}
